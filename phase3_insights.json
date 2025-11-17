@@ -1,0 +1,154 @@
+{
+  "top_correlations": [
+    {
+      "indicator1": "S1: Demographic Pressures",
+      "indicator2": "P2: Public Services",
+      "correlation": 0.9160933342260222
+    },
+    {
+      "indicator1": "P1: State Legitimacy",
+      "indicator2": "P3: Human Rights",
+      "correlation": 0.9103651805796577
+    },
+    {
+      "indicator1": "E2: Economic Inequality",
+      "indicator2": "P2: Public Services",
+      "correlation": 0.8915907934570096
+    },
+    {
+      "indicator1": "P1: State Legitimacy",
+      "indicator2": "C2: Factionalized Elites",
+      "correlation": 0.8631786049265209
+    },
+    {
+      "indicator1": "S1: Demographic Pressures",
+      "indicator2": "E2: Economic Inequality",
+      "correlation": 0.8537424707753625
+    },
+    {
+      "indicator1": "E1: Economy",
+      "indicator2": "P2: Public Services",
+      "correlation": 0.8055426342124574
+    },
+    {
+      "indicator1": "P3: Human Rights",
+      "indicator2": "C2: Factionalized Elites",
+      "correlation": 0.7920954905630861
+    },
+    {
+      "indicator1": "P2: Public Services",
+      "indicator2": "C1: Security Apparatus",
+      "correlation": 0.7748620239716592
+    },
+    {
+      "indicator1": "P3: Human Rights",
+      "indicator2": "C1: Security Apparatus",
+      "correlation": 0.7583901039367921
+    },
+    {
+      "indicator1": "E1: Economy",
+      "indicator2": "X1: External Intervention",
+      "correlation": 0.757299011889536
+    },
+    {
+      "indicator1": "C1: Security Apparatus",
+      "indicator2": "C2: Factionalized Elites",
+      "correlation": 0.7505901646656006
+    },
+    {
+      "indicator1": "S1: Demographic Pressures",
+      "indicator2": "C1: Security Apparatus",
+      "correlation": 0.740938360463958
+    },
+    {
+      "indicator1": "S1: Demographic Pressures",
+      "indicator2": "E1: Economy",
+      "correlation": 0.7390900880956384
+    },
+    {
+      "indicator1": "P1: State Legitimacy",
+      "indicator2": "C1: Security Apparatus",
+      "correlation": 0.7378219594898153
+    },
+    {
+      "indicator1": "E3: Human Flight and Brain Drain",
+      "indicator2": "X1: External Intervention",
+      "correlation": 0.7321412101858528
+    },
+    {
+      "indicator1": "E2: Economic Inequality",
+      "indicator2": "E1: Economy",
+      "correlation": 0.7303869469906569
+    },
+    {
+      "indicator1": "E3: Human Flight and Brain Drain",
+      "indicator2": "E1: Economy",
+      "correlation": 0.7220398596861239
+    },
+    {
+      "indicator1": "S2: Refugees and IDPs",
+      "indicator2": "P2: Public Services",
+      "correlation": 0.720518504956332
+    },
+    {
+      "indicator1": "C3: Group Grievance",
+      "indicator2": "C2: Factionalized Elites",
+      "correlation": 0.7095841175862092
+    },
+    {
+      "indicator1": "E1: Economy",
+      "indicator2": "C1: Security Apparatus",
+      "correlation": 0.7047306784934105
+    }
+  ],
+  "total_score_correlations": [
+    {
+      "indicator": "P2: Public Services",
+      "correlation": 0.8969764660977875
+    },
+    {
+      "indicator": "C1: Security Apparatus",
+      "correlation": 0.8822225490801152
+    },
+    {
+      "indicator": "C2: Factionalized Elites",
+      "correlation": 0.8758710926361098
+    },
+    {
+      "indicator": "S1: Demographic Pressures",
+      "correlation": 0.8656857979313489
+    },
+    {
+      "indicator": "P1: State Legitimacy",
+      "correlation": 0.8605779587803721
+    },
+    {
+      "indicator": "E1: Economy",
+      "correlation": 0.8410997370384821
+    },
+    {
+      "indicator": "P3: Human Rights",
+      "correlation": 0.8393843041659382
+    },
+    {
+      "indicator": "E2: Economic Inequality",
+      "correlation": 0.8347752149732449
+    },
+    {
+      "indicator": "X1: External Intervention",
+      "correlation": 0.8107464823482229
+    },
+    {
+      "indicator": "S2: Refugees and IDPs",
+      "correlation": 0.8076571247123419
+    },
+    {
+      "indicator": "E3: Human Flight and Brain Drain",
+      "correlation": 0.7291153534813446
+    },
+    {
+      "indicator": "C3: Group Grievance",
+      "correlation": 0.7048937651118323
+    }
+  ]
+}

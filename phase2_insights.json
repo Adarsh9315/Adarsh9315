@@ -1,0 +1,229 @@
+{
+  "indicator_statistics": {
+    "S1: Demographic Pressures": {
+      "mean": 5.955865921787709,
+      "median": 5.9,
+      "std": 2.27872591641618,
+      "min": 1.1,
+      "max": 10.0,
+      "range": 8.9,
+      "unique_values": 77
+    },
+    "S2: Refugees and IDPs": {
+      "mean": 4.764245810055866,
+      "median": 4.5,
+      "std": 2.373935211558261,
+      "min": 0.5,
+      "max": 10.0,
+      "range": 9.5,
+      "unique_values": 77
+    },
+    "C3: Group Grievance": {
+      "mean": 5.574860335195531,
+      "median": 5.5,
+      "std": 2.367757284654794,
+      "min": 0.3,
+      "max": 9.7,
+      "range": 9.399999999999999,
+      "unique_values": 79
+    },
+    "E3: Human Flight and Brain Drain": {
+      "mean": 5.184357541899441,
+      "median": 5.6,
+      "std": 2.079590767215045,
+      "min": 0.4,
+      "max": 10.0,
+      "range": 9.6,
+      "unique_values": 74
+    },
+    "E2: Economic Inequality": {
+      "mean": 5.323463687150839,
+      "median": 5.2,
+      "std": 2.0685464859860425,
+      "min": 1.4,
+      "max": 9.6,
+      "range": 8.2,
+      "unique_values": 70
+    },
+    "E1: Economy": {
+      "mean": 5.687150837988827,
+      "median": 6.0,
+      "std": 2.2007409974356906,
+      "min": 1.0,
+      "max": 9.9,
+      "range": 8.9,
+      "unique_values": 70
+    },
+    "P1: State Legitimacy": {
+      "mean": 5.741340782122904,
+      "median": 6.4,
+      "std": 2.9018534160745704,
+      "min": 0.3,
+      "max": 10.0,
+      "range": 9.7,
+      "unique_values": 75
+    },
+    "P2: Public Services": {
+      "mean": 5.4592178770949715,
+      "median": 5.1,
+      "std": 2.5812986568070095,
+      "min": 0.9,
+      "max": 10.0,
+      "range": 9.1,
+      "unique_values": 83
+    },
+    "P3: Human Rights": {
+      "mean": 5.4368715083798875,
+      "median": 5.7,
+      "std": 2.6025880032878472,
+      "min": 0.4,
+      "max": 9.9,
+      "range": 9.5,
+      "unique_values": 82
+    },
+    "C1: Security Apparatus": {
+      "mean": 5.014525139664804,
+      "median": 5.1,
+      "std": 2.3798100134689624,
+      "min": 0.3,
+      "max": 10.0,
+      "range": 9.7,
+      "unique_values": 78
+    },
+    "C2: Factionalized Elites": {
+      "mean": 6.618435754189944,
+      "median": 7.2,
+      "std": 2.4278685825215818,
+      "min": 1.0,
+      "max": 10.0,
+      "range": 9.0,
+      "unique_values": 80
+    },
+    "X1: External Intervention": {
+      "mean": 5.0720670391061455,
+      "median": 5.3,
+      "std": 2.5778010130528384,
+      "min": 0.3,
+      "max": 10.0,
+      "range": 9.7,
+      "unique_values": 77
+    }
+  },
+  "total_score_stats": {
+    "mean": 65.83240223463687,
+    "median": 68.19999999999999,
+    "std": 23.96625109164677,
+    "min": 14.5,
+    "max": 111.89999999999999
+  },
+  "fragility_categories": {
+    "High Alert": 84,
+    "Alert": 47,
+    "Very High Alert": 30,
+    "Sustainable": 18
+  },
+  "top_10_most_fragile": [
+    {
+      "rank": "179th",
+      "country": "Norway",
+      "total": 14.5
+    },
+    {
+      "rank": "178th",
+      "country": "Iceland",
+      "total": 15.700000000000001
+    },
+    {
+      "rank": "177th",
+      "country": "Finland",
+      "total": 16.0
+    },
+    {
+      "rank": "176th",
+      "country": "New Zealand",
+      "total": 16.7
+    },
+    {
+      "rank": "175th",
+      "country": "Switzerland",
+      "total": 17.799999999999997
+    },
+    {
+      "rank": "174th",
+      "country": "Denmark",
+      "total": 17.900000000000002
+    },
+    {
+      "rank": "173rd",
+      "country": "Canada",
+      "total": 18.9
+    },
+    {
+      "rank": "172nd",
+      "country": "Luxembourg",
+      "total": 19.5
+    },
+    {
+      "rank": "171st",
+      "country": "Ireland",
+      "total": 19.5
+    },
+    {
+      "rank": "170th",
+      "country": "Sweden",
+      "total": 20.6
+    }
+  ],
+  "top_10_least_fragile": [
+    {
+      "rank": "1st",
+      "country": "Somalia",
+      "total": 111.89999999999999
+    },
+    {
+      "rank": "2nd",
+      "country": "Yemen",
+      "total": 108.89999999999999
+    },
+    {
+      "rank": "3rd",
+      "country": "South Sudan",
+      "total": 108.50000000000001
+    },
+    {
+      "rank": "4th",
+      "country": "Congo Democratic Republic",
+      "total": 107.19999999999997
+    },
+    {
+      "rank": "5th",
+      "country": "Syria",
+      "total": 107.10000000000001
+    },
+    {
+      "rank": "6th",
+      "country": "Afghanistan",
+      "total": 106.60000000000001
+    },
+    {
+      "rank": "7th",
+      "country": "Sudan",
+      "total": 106.19999999999999
+    },
+    {
+      "rank": "8th",
+      "country": "Central African Republic",
+      "total": 105.70000000000002
+    },
+    {
+      "rank": "9th",
+      "country": "Chad",
+      "total": 104.60000000000001
+    },
+    {
+      "rank": "10th",
+      "country": "Haiti",
+      "total": 102.89999999999999
+    }
+  ]
+}
