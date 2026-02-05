@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loading Screen</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+        min-height: 100vh;
+        background: #0b0b0b;
+        color: #f2f2f2;
+      }
+      .page {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 32px;
+      }
+      .loading-screen {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at top, #1c1c1c, #050505 65%);
+        transition: opacity 240ms ease, visibility 240ms ease;
+        z-index: 1000;
+      }
+      .loading-screen.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .loader {
+        display: grid;
+        place-items: center;
+        gap: 16px;
+      }
+      .spinner {
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        border: 5px solid rgba(255, 255, 255, 0.2);
+        border-top-color: #38bdf8;
+        animation: spin 900ms linear infinite;
+      }
+      .loading-text {
+        font-size: 1rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .dots::after {
+        content: "";
+        display: inline-block;
+        width: 1.2em;
+        text-align: left;
+        animation: dots 1.3s steps(4, end) infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @keyframes dots {
+        0% {
+          content: "";
+        }
+        25% {
+          content: ".";
+        }
+        50% {
+          content: "..";
+        }
+        75% {
+          content: "...";
+        }
+        100% {
+          content: "";
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .spinner,
+        .dots::after {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen" aria-live="polite">
+      <div class="loader">
+        <div class="spinner" role="progressbar" aria-label="Loading"></div>
+        <div class="loading-text">Loading<span class="dots"></span></div>
+      </div>
+    </div>
+
+    <main class="page">
+      <div>
+        <h1>Welcome</h1>
+        <p>Your content is ready once the loading screen fades.</p>
+      </div>
+    </main>
+
+    <script>
+      const loadingScreen = document.getElementById("loadingScreen");
+      const hideLoadingScreen = () => {
+        if (!loadingScreen) return;
+        loadingScreen.classList.add("is-hidden");
+      };
+
+      window.addEventListener("load", () => {
+        setTimeout(hideLoadingScreen, 400);
+      });
+    </script>
+  </body>
+</html>
