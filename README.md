@@ -10,9 +10,9 @@
 
 ## <img src="https://c.tenor.com/NCRHhqkXrJYAAAAi/programmers-go-internet.gif" width="25">  <b>About Me</b>
 
-- 🔭 I’m currently working in `Veera Health` as `Head Of Engineering and Founding Member`
+- 🔭 I’m currently working in `Blackbox AI` as `Lead full-stack Engineer.`
 
-- 👯 I’m looking forward to collaborate on open source projects.
+- 👯 I’m looking forward to collaborating on open source projects.
 
 - 👨‍💻 You can access all of my open-source projects here on **[GitHub](https://github.com/Adarsh9315)**
 
