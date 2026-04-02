@@ -10,7 +10,7 @@
 
 ## <img src="https://c.tenor.com/NCRHhqkXrJYAAAAi/programmers-go-internet.gif" width="25">  <b>About Me</b>
 
-- 🔭 I’m currently working in `Blackbox AI` as `Lead full-stack Engineer.`
+- 🔭 I’m currently working in `Blackbox AI` as `full-stack Engineer.`
 
 - 👯 I’m looking forward to collaborating on open source projects.
 
